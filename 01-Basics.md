@@ -13,3 +13,4 @@ OJET uses different technologies to offer a stable and user friendly framework.
 ## Require.js
 * RequireJS is a JavaScript file and module loader. 
 * Using this modular script loader improves the speed of the application.
+* Ref - https://www.youtube.com/watch?v=cSy6_tNNZsE
