@@ -9,7 +9,7 @@ Oracle JavaScript Extension Toolkit (Oracle JET) is an open source web developme
 * JET doesn't choose newest technology. 
 * It chooses stable and reliable technology over latest.
 * JET is not another new java script library, tool
-* JET uses all the different libraries and gives us a framework with built in components.
+* It uses all the different libraries and gives us a framework with built in components.
 
 ## Reference
 * https://www.oracle.com/webfolder/technetwork/jet/jetCookbook.html
@@ -26,7 +26,23 @@ OJET uses different technologies to offer a stable and user friendly framework.
 ## Require.js
 * RequireJS is a JavaScript file and module loader. 
 * JET delegates the loading of files to `Require.js`
-* It helps us to build modules (Asynchronous Module Definition 
-* Using this modular script loader improves the speed of the application.
+* It helps us to build modules (Asynchronous Module Definition)
+* And the lazy loading of the modules improves the speed of the application.
+* Go to `src\index.html` file, it uses `require.js` & `main.js`
+* The `main.js` is the entry point to the application
+* It has a Require.js constructor with all the modules to start with
+* The main.js application is like the public static main method of Java
+* The main.js file has the require block
+* The module js files use the define block.
+* Configuration block is found at the top of `main.js` file
+* Main.js is the central location for listing libraries
+* We need to build the project to see the the referenced libraries.
+* Do npm build or ojet serve. It will create a folder `src\web`
+* Then view the library files `web\js\libs`
+
+## Knockout.js
+* Knockout.js specializes in binding data between the view and HTML & view model
+
+
 
 * Ref - https://www.youtube.com/watch?v=cSy6_tNNZsE
