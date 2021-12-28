@@ -39,10 +39,26 @@ OJET uses different technologies to offer a stable and user friendly framework.
 * We need to build the project to see the the referenced libraries.
 * Do npm build or ojet serve. It will create a folder `src\web`
 * Then view the library files `web\js\libs`
+* Ref - https://www.youtube.com/watch?v=cSy6_tNNZsE
 
 ## Knockout.js
-* Knockout.js specializes in binding data between the view and HTML & view model
+* Knockout.js specializes in binding data between the view (HTML) & view model (java script)
+* This is called two-way data binding
+* MVVM Model
+<pre>
+View - (HTML+ Declarative bindings) 
+            ^  
+            |
+         automatic
+            | 
+            v
+View Model (Java script+Observables)
+            ^
+            |
+       Ajax/form posts
+            |
+            v    
+Model (any server side technology) 
+</pre>
+* Knock out observable updates the HTML/Java script variable whenever anything is changed. 
 
-
-
-* Ref - https://www.youtube.com/watch?v=cSy6_tNNZsE
