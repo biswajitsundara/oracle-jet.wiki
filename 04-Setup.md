@@ -17,13 +17,13 @@ In Visual Studio Code go to view -> Extensions -> Search for `Oracle JET Core` a
 
 ## JET Commands
 
-| Description                                | Description          |
-| -----------                                | -----------          |
-| Check the oracle jet version               | ojet --version       |
-| To get help on commands                    | ojet help            |
-| To get help on specific topic              | ojet help create     |
-| Open current running folder in VS code     | start .              |
-
+| Description                                | Description                                |
+| -----------                                | -----------                                |
+| Check the oracle jet version               | ojet --version                             |
+| To get help on commands                    | ojet help                                  |
+| To get help on specific topic              | ojet help create                           |
+| Open current running folder in VS code     | start .                                    |
+| Launch the app in different port           | ojet serve --server-port=3001              |
 
 ## Edit The Configurations
 ### 1. Change App Name
@@ -33,3 +33,4 @@ In Visual Studio Code go to view -> Extensions -> Search for `Oracle JET Core` a
 ### 2. Change the userLogin
 `MyApp\src\js\appController.js`
 <br>this.userLogin = ko.observable("biswajit.sundara@bisbank.com");
+
