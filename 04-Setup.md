@@ -22,6 +22,7 @@ In Visual Studio Code go to view -> Extensions -> Search for `Oracle JET Core` a
 | Check the oracle jet version               | ojet --version       |
 | To get help on commands                    | ojet help            |
 | To get help on specific topic              | ojet help create     |
+| Open current running folder in VS code     | start .              |
 
 
 ## Edit The Configurations
