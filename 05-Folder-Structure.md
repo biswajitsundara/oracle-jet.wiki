@@ -5,7 +5,7 @@ Oracle JET has a neat and clean folder structure.
 |       ├── config
 |              ├── oraclejet-build.js     # User can configure the build tasks here
 |              ├── oraclejet-serve.js     # Server tasks are here       
-|       ├── Hooks                         # The folder has a set of js files afterbuild, afterserve, beforeserve etc.
+|       ├── Hooks                         # The folder has js files afterbuild, afterserve, beforeserve etc.
 | 
 ├── staged-themes                         # This is the folder populated by OJET
 |
