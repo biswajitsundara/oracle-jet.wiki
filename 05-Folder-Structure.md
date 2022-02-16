@@ -3,9 +3,9 @@ Oracle JET has a neat and clean folder structure.
 <pre>
 ├── scripts
 |       ├── config
-|              ├── oraclejet-build.js           # User can configure the build tasks here
-|              ├── oraclejet-serve.js           # Server tasks are here       
-|       ├── Hooks                               # The folder has a set of js files afterbuild, afterserve, beforeserve etc.
+|              ├── oraclejet-build.js     # User can configure the build tasks here
+|              ├── oraclejet-serve.js     # Server tasks are here       
+|       ├── Hooks                         # The folder has a set of js files afterbuild, afterserve, beforeserve etc.
 | 
 ├── docs                    # Documentation files (alternatively `doc`)
 │   ├── TOC.md              # Table of contents
