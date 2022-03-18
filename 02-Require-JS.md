@@ -1,5 +1,20 @@
-## Require.js
+## Basics
 * RequireJS is a JavaScript file and module loader. 
+* Using this will improve the speed and quality of the code
+* When we have multiple <script src=""></script> in HTML file then it creates issues
+* When we accidentally introduce a variable in two files, also when we call method of one file into another before its loaded
+* require.js will not load the file twice
+
+## Setup
+This is bundled with OJET however if we want to explore only Require.js then
+* Go to https://requirejs.org/
+* download the minified version
+
+## Expand
+* Require keyword, define keyword
+* Sample test.
+
+## Require.js is in OJET
 * JET delegates the loading of files to `Require.js`
 * It helps us to build modules (Asynchronous Module Definition)
 * And the lazy loading of the modules improves the speed of the application.
